@@ -91,7 +91,10 @@ public partial class MainPage : ContentPage
         lblResumen.Text=$"Orden de: {nombre}  "; 
         lblResumen2.Text = $"Pizza:  {tam} con  {string.Join(" , " , extras)}  y su Total es: {total.ToString("C", CultureInfo.CreateSpecificCulture("es-MX"))}";
 
-        if (Display == "ERROR: Seleccione el tipo de entrega" || Display == "ERROR: Por favor ingrese su nombre" || Display == "ERROR: Por favor seleccione un tamaño de pizza" || Display == "ERROR: Por favor seleccione al menos un ingrediente")
+        if (Display == "ERROR: Seleccione el tipo de entrega" 
+        || Display == "ERROR: Por favor ingrese su nombre" 
+        || Display == "ERROR: Por favor seleccione un tamaño de pizza" 
+        || Display == "ERROR: Por favor seleccione al menos un ingrediente")
         {
             Display = "";
         }

@@ -1,18 +1,27 @@
-
 {
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "maui: Build",
-            "type": "process",
+            "label": "Run MAUI Windows",
+            "type": "shell",
             "command": "dotnet",
             "args": [
-                "build",
+                "run",
+                "--project",
                 "${workspaceFolder}/MauiApp01.csproj",
                 "-f",
-                "net11.0-windows10.0.19041.0"
+                "net11.0-windows10.0.19041.0",
+                "--no-launch-profile"
             ],
-            "problemMatcher": "$msCompile"
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
         }
     ]
 }

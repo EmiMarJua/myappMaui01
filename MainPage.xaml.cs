@@ -19,7 +19,23 @@ public partial class MainPage : ContentPage
         private set { if (_display != value) { _display = value; OnPropertyChanged(); } }
     }
 
-    
+    private void OnSaludar(object sender, EventArgs e)
+    {
+        
+        string nombre = txtNombre.Text;
 
+        if(string.IsNullOrWhiteSpace(nombre))
+        {
+            Display = "ERROR, Por favor ingrese su nombre";
+        }
+        else
+        {
+            lblSaludo.Text = $"Hola, {nombre}!";
+            Display = "";
+        }
+
+    }
+    
+    
     
 }

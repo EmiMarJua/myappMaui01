@@ -4,10 +4,26 @@
              xmlns:local="clr-namespace:MauiApp01"
              x:Class="MauiApp01.MainPage"
              x:DataType="local:MainPage"
-             Title="Pizzeria Checo">
+             Title="Examen de la Tercera Unidad">
 
     <ScrollView>
         
+        <VerticalStackLayout>
+            <Label Text="Mi primera APP" Padding="10" TextColor="#5BCCCACA" FontAttributes="Bold" FontSize="20"/>
+
+            <Entry x:Name="txtNombre" Placeholder="Escribe tu nombre aqui"  />
+
+            <VerticalStackLayout VerticalOptions="Center"  Padding="15">
+                <Button Text="Saludar" BackgroundColor="#FF2584A4" 
+                TextColor="Black" FontAttributes="Bold" Clicked="OnSaludar"  WidthRequest="200" HeightRequest="30" />
+            </VerticalStackLayout>
+
+            <Label  x:Name="lblSaludo" TextColor="#FF17956B" Padding="10"  FontSize="20" FontAttributes="Bold"/>
+
+            <Label Text="{Binding Display}" TextColor="Red" FontSize="22" />
+
+        </VerticalStackLayout>
+
     </ScrollView>
 
 </ContentPage>
